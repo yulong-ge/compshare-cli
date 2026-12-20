@@ -1,5 +1,7 @@
 # compshare-cli
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 面向 [CompShare](https://www.compshare.cn/) 云 GPU 租用平台的 Python 命令行工具，覆盖智能体和人工终端常用的租用闭环：查询资源、查价、容量检查、创建前 dry-run、实例列表/详情、启动/停止/重启/删除。
 
 English documentation: [`README.en.md`](README.en.md)
@@ -249,6 +251,6 @@ compshare instance delete <INSTANCE_ID> --agent --yes
 - [CompShare 操作示例文档](https://www.compshare.cn/docs/gpus/operationexample)
 - [CompShare Python SDK 示例](https://github.com/ucloud/compshare-developer-examples/tree/main/python-sdk/compshare)
 
-## 开源协议
+## 许可协议
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`，MIT + NO CLAUDE License；源码可用协议，非 OSI 开源协议）。

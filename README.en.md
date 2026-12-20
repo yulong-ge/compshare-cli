@@ -1,5 +1,7 @@
 # compshare-cli
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Python CLI for common [CompShare](https://www.compshare.cn/) GPU rental workflows.
 
 中文文档：[`README.md`](README.md)
@@ -174,4 +176,4 @@ If `CHANGELOG.md` does not contain the matching version section, the automated r
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT + NO CLAUDE License.
