@@ -3,6 +3,8 @@ name = "compshare"
 version = "0.2.1"
 description = "Add your description here"
 readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [
     { name = "geyulong", email = "geyvlong@stu.hit.edu.cn" }
 ]
